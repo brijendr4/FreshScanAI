@@ -1,0 +1,67 @@
+{
+  "task": "freshness",
+  "model": "mobilenetv2_2_class_classifier",
+  "model_file": "freshness_mobilenetv2.keras",
+  "manifest_file": "freshness.csv",
+  "created_at_utc": "2026-12-21T16:34:36.114905+00:00",
+  "input": {
+    "image_size": [
+      128,
+      128
+    ],
+    "channels": 3,
+    "color_mode": "RGB",
+    "normalization": "pixel values scaled to [-1, 1] in model"
+  },
+  "classes": [
+    "Healthy",
+    "Rotten"
+  ],
+  "backbone": "mobilenetv2",
+  "pretrained_weights": "ImageNet",
+  "sampling": {
+    "seed": 42,
+    "max_per_class_per_split": 100,
+    "counts": {
+      "train": 2800,
+      "validation": 2141,
+      "test": 2141
+    }
+  },
+  "training": {
+    "epochs_requested": 5,
+    "epochs_completed": 5,
+    "best_validation_accuracy": 0.9093881249427795,
+    "batch_size": 2,
+    "optimizer": "Adam",
+    "framework_version": "2.22.0",
+    "device": "CPU"
+  },
+  "test_metrics": {
+    "accuracy": 0.9061186361513311,
+    "macro_precision": 0.9063536591969452,
+    "macro_recall": 0.9060274125620256,
+    "macro_f1": 0.9060858554942397,
+    "confusion_matrix": [
+      [
+        990,
+        89
+      ],
+      [
+        112,
+        950
+      ]
+    ]
+  },
+  "test_metrics_by_dataset": {
+    "freshness": {
+      "sample_count": 2141,
+      "accuracy": 0.9061186361513311
+    }
+  },
+  "limitations": [
+    "Frozen ImageNet MobileNetV2 features with a project-specific classification head; not a production model.",
+    "Confidence values are not calibrated and are not guarantees.",
+    "Freshness dataset labels are Healthy and Rotten only; no intermediate freshness class is represented."
+  ]
+}

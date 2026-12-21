@@ -1,0 +1,57 @@
+{
+  "task": "freshness",
+  "model": "freshness_baseline_cnn",
+  "model_file": "freshness.keras",
+  "created_at_utc": "2026-12-20T17:58:24.551243+00:00",
+  "input": {
+    "image_size": [
+      96,
+      96
+    ],
+    "channels": 3,
+    "color_mode": "RGB",
+    "normalization": "pixel values divided by 255 in model"
+  },
+  "classes": [
+    "Healthy",
+    "Rotten"
+  ],
+  "sampling": {
+    "seed": 42,
+    "max_per_class_per_split": 50,
+    "counts": {
+      "train": 1400,
+      "validation": 1240,
+      "test": 1240
+    }
+  },
+  "training": {
+    "epochs_requested": 3,
+    "epochs_completed": 3,
+    "batch_size": 4,
+    "optimizer": "Adam",
+    "framework_version": "2.22.0",
+    "device": "CPU"
+  },
+  "test_metrics": {
+    "accuracy": 0.6556451612903226,
+    "macro_precision": 0.6735213849228101,
+    "macro_recall": 0.6556451612903226,
+    "macro_f1": 0.6465418201213753,
+    "confusion_matrix": [
+      [
+        307,
+        313
+      ],
+      [
+        114,
+        506
+      ]
+    ]
+  },
+  "limitations": [
+    "Small CNN trained on a capped, balanced sample; not a production model.",
+    "Confidence values are not calibrated and are not guarantees.",
+    "Freshness dataset labels are Healthy and Rotten only; no intermediate freshness class is represented."
+  ]
+}

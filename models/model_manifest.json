@@ -1,0 +1,346 @@
+{
+  "format_version": 1,
+  "created_at_utc": "2026-12-21T16:34:51.425125+00:00",
+  "storage_format": "Keras v3 .keras",
+  "models": [
+    {
+      "task": "recognition",
+      "model_file": "recognition.keras",
+      "model_size_bytes": 353511,
+      "sha256": "c58206b77902587fc19da76564d875d46b66a2a1c62ff35aabd8dd9407ac760f",
+      "report_file": "recognition_metrics.json",
+      "backbone": "small_cnn",
+      "pretrained_weights": null,
+      "input": {
+        "image_size": [
+          96,
+          96
+        ],
+        "channels": 3,
+        "color_mode": "RGB",
+        "normalization": "pixel values divided by 255 in model"
+      },
+      "classes": [
+        "apple",
+        "banana",
+        "beetroot",
+        "bell pepper",
+        "cabbage",
+        "capsicum",
+        "carrot",
+        "cauliflower",
+        "chilli pepper",
+        "corn",
+        "cucumber",
+        "eggplant",
+        "garlic",
+        "ginger",
+        "grapes",
+        "jalepeno",
+        "kiwi",
+        "lemon",
+        "lettuce",
+        "mango",
+        "onion",
+        "orange",
+        "paprika",
+        "pear",
+        "peas",
+        "pineapple",
+        "pomegranate",
+        "potato",
+        "raddish",
+        "soy beans",
+        "spinach",
+        "sweetcorn",
+        "sweetpotato",
+        "tomato",
+        "turnip",
+        "watermelon"
+      ],
+      "manifest_file": null,
+      "test_metrics": {
+        "accuracy": 0.1615598885793872,
+        "macro_precision": 0.11270434812101479,
+        "macro_recall": 0.1632716049382716,
+        "macro_f1": 0.10669530262348802
+      },
+      "test_metrics_by_dataset": {},
+      "training": {
+        "epochs_requested": 3,
+        "epochs_completed": 3,
+        "best_validation_accuracy": 0.18803418803418803,
+        "batch_size": 4,
+        "optimizer": "Adam",
+        "framework_version": "2.22.0",
+        "device": "CPU"
+      },
+      "limitations": [
+        "Small CNN trained from scratch on a capped, balanced sample; not a production model.",
+        "Confidence values are not calibrated and are not guarantees.",
+        "Recognition is limited to the listed dataset classes."
+      ]
+    },
+    {
+      "task": "recognition",
+      "model_file": "recognition_mobilenetv2.keras",
+      "model_size_bytes": 10182544,
+      "sha256": "a78c84431a478e4ccddeaf862000b347fc35b9ab2bb89a2c3f524577dc7b5964",
+      "report_file": "recognition_mobilenetv2_metrics.json",
+      "backbone": "mobilenetv2",
+      "pretrained_weights": "ImageNet",
+      "input": {
+        "image_size": [
+          128,
+          128
+        ],
+        "channels": 3,
+        "color_mode": "RGB",
+        "normalization": "pixel values scaled to [-1, 1] in model"
+      },
+      "classes": [
+        "apple",
+        "banana",
+        "beetroot",
+        "bell pepper",
+        "cabbage",
+        "capsicum",
+        "carrot",
+        "cauliflower",
+        "chilli pepper",
+        "corn",
+        "cucumber",
+        "eggplant",
+        "garlic",
+        "ginger",
+        "grapes",
+        "jalepeno",
+        "kiwi",
+        "lemon",
+        "lettuce",
+        "mango",
+        "onion",
+        "orange",
+        "paprika",
+        "pear",
+        "peas",
+        "pineapple",
+        "pomegranate",
+        "potato",
+        "raddish",
+        "soy beans",
+        "spinach",
+        "sweetcorn",
+        "sweetpotato",
+        "tomato",
+        "turnip",
+        "watermelon"
+      ],
+      "manifest_file": null,
+      "test_metrics": {
+        "accuracy": 0.9415041782729805,
+        "macro_precision": 0.9483747733747732,
+        "macro_recall": 0.9416666666666667,
+        "macro_f1": 0.9407249019001386
+      },
+      "test_metrics_by_dataset": {},
+      "training": {
+        "epochs_requested": 5,
+        "epochs_completed": 5,
+        "batch_size": 2,
+        "optimizer": "Adam",
+        "framework_version": "2.22.0",
+        "device": "CPU"
+      },
+      "limitations": [
+        "Frozen ImageNet MobileNetV2 features with a project-specific classification head; not a production model.",
+        "Confidence values are not calibrated and are not guarantees.",
+        "Recognition is limited to the listed dataset classes."
+      ]
+    },
+    {
+      "task": "recognition",
+      "model_file": "recognition_mobilenetv2_augmented.keras",
+      "model_size_bytes": 9812516,
+      "sha256": "5434d4e68e7ce47d01499b54f00462023a5a8f24dc3a3ed38c64ad8f2cc5c8fd",
+      "report_file": "recognition_mobilenetv2_augmented_metrics.json",
+      "backbone": "mobilenetv2",
+      "pretrained_weights": "ImageNet",
+      "input": {
+        "image_size": [
+          128,
+          128
+        ],
+        "channels": 3,
+        "color_mode": "RGB",
+        "normalization": "pixel values scaled to [-1, 1] in model"
+      },
+      "classes": [
+        "apple",
+        "banana",
+        "beetroot",
+        "bell pepper",
+        "cabbage",
+        "capsicum",
+        "carrot",
+        "cauliflower",
+        "chilli pepper",
+        "corn",
+        "cucumber",
+        "eggplant",
+        "garlic",
+        "ginger",
+        "grapes",
+        "jalepeno",
+        "kiwi",
+        "lemon",
+        "lettuce",
+        "mango",
+        "onion",
+        "orange",
+        "paprika",
+        "pear",
+        "peas",
+        "pineapple",
+        "pomegranate",
+        "potato",
+        "raddish",
+        "soy beans",
+        "spinach",
+        "sweetcorn",
+        "sweetpotato",
+        "tomato",
+        "turnip",
+        "watermelon"
+      ],
+      "manifest_file": "recognition_augmented.csv",
+      "test_metrics": {
+        "accuracy": 0.8977519941986947,
+        "macro_precision": 0.9052985711585682,
+        "macro_recall": 0.9232614480320902,
+        "macro_f1": 0.9082668424834872
+      },
+      "test_metrics_by_dataset": {
+        "freshness": {
+          "sample_count": 1020,
+          "accuracy": 0.884313725490196
+        },
+        "recognition": {
+          "sample_count": 359,
+          "accuracy": 0.935933147632312
+        }
+      },
+      "training": {
+        "epochs_requested": 5,
+        "epochs_completed": 5,
+        "best_validation_accuracy": 0.8986141681671143,
+        "batch_size": 2,
+        "optimizer": "Adam",
+        "framework_version": "2.22.0",
+        "device": "CPU"
+      },
+      "limitations": [
+        "Frozen ImageNet MobileNetV2 features with a project-specific classification head; not a production model.",
+        "Confidence values are not calibrated and are not guarantees.",
+        "Recognition is limited to the listed dataset classes."
+      ]
+    },
+    {
+      "task": "freshness",
+      "model_file": "freshness.keras",
+      "model_size_bytes": 326988,
+      "sha256": "1fbfa81c86800a9d6f3942118dcdc677e45d7cd491774f1f7ecaabaf27a8f83b",
+      "report_file": "freshness_metrics.json",
+      "backbone": "small_cnn",
+      "pretrained_weights": null,
+      "input": {
+        "image_size": [
+          96,
+          96
+        ],
+        "channels": 3,
+        "color_mode": "RGB",
+        "normalization": "pixel values divided by 255 in model"
+      },
+      "classes": [
+        "Healthy",
+        "Rotten"
+      ],
+      "manifest_file": null,
+      "test_metrics": {
+        "accuracy": 0.6556451612903226,
+        "macro_precision": 0.6735213849228101,
+        "macro_recall": 0.6556451612903226,
+        "macro_f1": 0.6465418201213753
+      },
+      "test_metrics_by_dataset": {},
+      "training": {
+        "epochs_requested": 3,
+        "epochs_completed": 3,
+        "batch_size": 4,
+        "optimizer": "Adam",
+        "framework_version": "2.22.0",
+        "device": "CPU"
+      },
+      "limitations": [
+        "Small CNN trained on a capped, balanced sample; not a production model.",
+        "Confidence values are not calibrated and are not guarantees.",
+        "Freshness dataset labels are Healthy and Rotten only; no intermediate freshness class is represented."
+      ]
+    },
+    {
+      "task": "freshness",
+      "model_file": "freshness_mobilenetv2.keras",
+      "model_size_bytes": 9638298,
+      "sha256": "732acd3ca00ff0bb11c8934462d26c14d0d7d3581640bfa10be6a9b847b9acbf",
+      "report_file": "freshness_mobilenetv2_metrics.json",
+      "backbone": "mobilenetv2",
+      "pretrained_weights": "ImageNet",
+      "input": {
+        "image_size": [
+          128,
+          128
+        ],
+        "channels": 3,
+        "color_mode": "RGB",
+        "normalization": "pixel values scaled to [-1, 1] in model"
+      },
+      "classes": [
+        "Healthy",
+        "Rotten"
+      ],
+      "manifest_file": "freshness.csv",
+      "test_metrics": {
+        "accuracy": 0.9061186361513311,
+        "macro_precision": 0.9063536591969452,
+        "macro_recall": 0.9060274125620256,
+        "macro_f1": 0.9060858554942397
+      },
+      "test_metrics_by_dataset": {
+        "freshness": {
+          "sample_count": 2141,
+          "accuracy": 0.9061186361513311
+        }
+      },
+      "training": {
+        "epochs_requested": 5,
+        "epochs_completed": 5,
+        "best_validation_accuracy": 0.9093881249427795,
+        "batch_size": 2,
+        "optimizer": "Adam",
+        "framework_version": "2.22.0",
+        "device": "CPU"
+      },
+      "limitations": [
+        "Frozen ImageNet MobileNetV2 features with a project-specific classification head; not a production model.",
+        "Confidence values are not calibrated and are not guarantees.",
+        "Freshness dataset labels are Healthy and Rotten only; no intermediate freshness class is represented."
+      ]
+    }
+  ],
+  "notes": [
+    "This manifest describes the local saved models; it does not bundle datasets.",
+    "Model confidence values are not calibrated.",
+    "Freshness predicts Healthy or Rotten only, not food safety."
+  ]
+}

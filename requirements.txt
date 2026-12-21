@@ -1,0 +1,7 @@
+# Web application
+streamlit==1.68.0
+
+# Image recognition, freshness inference, training, and image processing
+tensorflow==2.22.0
+numpy==2.5.5
+Pillow==13.0.0
