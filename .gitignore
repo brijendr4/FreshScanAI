@@ -7,9 +7,4 @@ __pycache__/
 .streamlit/secrets.toml
 
 /data/datasets/
-/data/*.sqlite3
-/data/*.sqlite3-*
 
-/models/*.keras
-/models/*.h5
-/models/*.hdf5
