@@ -73,13 +73,39 @@ FreshScanAI/
 ```
 
 Datasets, trained models, SQLite databases, and virtual environments are
-intentionally excluded from version control. Add datasets manually under
+intentionally excluded from version control. Download the datasets into
 `data/datasets/recognition` and `data/datasets/freshness`; do not place them
 inside `.venv`.
 
 ## Prepare image datasets
 
-After extracting both datasets into the folders above, run:
+### Download datasets from Kaggle
+
+The project uses these Kaggle datasets:
+
+- [Fruits and Vegetables Image Recognition Dataset](https://www.kaggle.com/datasets/kritikseth/fruit-and-vegetable-image-recognition)
+  for recognition.
+- [Fruit and Vegetable Disease (Healthy vs Rotten)](https://www.kaggle.com/datasets/muhammad0subhan/fruit-and-vegetable-disease-healthy-vs-rotten)
+  for freshness.
+
+Install and authenticate the Kaggle CLI first, following
+[Kaggle's API setup instructions](https://www.kaggle.com/docs/api). Then, from
+the project directory in PowerShell, download and extract each dataset into its
+expected folder:
+
+```powershell
+python -m pip install kaggle
+kaggle datasets download -d kritikseth/fruit-and-vegetable-image-recognition -p data/datasets/recognition --unzip
+kaggle datasets download -d muhammad0subhan/fruit-and-vegetable-disease-healthy-vs-rotten -p data/datasets/freshness --unzip
+```
+
+The recognition folder must contain `train`, `validation`, and `test`
+subfolders. The freshness dataset may remain inside its extracted
+`Fruit And Vegetable Diseases Dataset` subfolder.
+
+### Prepare manifests
+
+After both downloads are extracted, run:
 
 ```powershell
 .\.venv\Scripts\python.exe src\prepare_data.py
